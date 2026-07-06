@@ -1,0 +1,414 @@
+{
+  "source": {
+    "store": "https://sportybella.com",
+    "review_provider": "Judge.me",
+    "harvested_at": "2026-07-06",
+    "method": "Server-rendered Judge.me markup in live store HTML (homepage carousel + footer badge + product pages). judge.me/reviews/sportybella.com is a JS shell with no server-rendered data.",
+    "notes": [
+      "Live aggregate on 2026-07-06 is 4.91 from 3960 reviews (task brief said 3958 - store gained reviews since).",
+      "Live 'Verified Reviews' footer badge shows 3836 (task brief said 3834).",
+      "All 15 quotes are verbatim from the 'Let customers speak for us' Judge.me carousel on the homepage.",
+      "Product images: base cdn.shopify.com URL without size suffix; append e.g. _400x400 before extension or use ?width= to resize."
+    ]
+  },
+  "aggregate": {
+    "rating": 4.91,
+    "review_count": 3960,
+    "verified_reviews_badge_count": 3836,
+    "verified_badge_stars_shown": 5,
+    "carousel_heading": "Let customers speak for us",
+    "carousel_subtext": "from 3960 reviews",
+    "provider_branding": "Powered by Judge.me",
+    "raw": {
+      "jdgm_all_reviews_rating_data_score": "4.91",
+      "jdgm_carousel_data_number_of_reviews": "3960",
+      "jdgm_verified_badge_total": "3836"
+    }
+  },
+  "quotes": [
+    {
+      "reviewer": "Mari",
+      "rating": 5,
+      "title": "Adjustable lacrosse bracelet",
+      "body": "The bracelet is great and so well crafted!",
+      "date": "07/06/2026",
+      "product_title": "Lacrosse Adjustable Rope Bracelet - Pick Charm",
+      "product_handle": "lacrosse-adjustable-rope-bracelet-pick-color-2",
+      "product_url": "https://sportybella.com/products/lacrosse-adjustable-rope-bracelet-pick-color-2",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Lacrosse_Black_Rope_Bracelet_13d7dc66-adf3-4361-ae68-b14a49ee9591.png?v=1750068098",
+      "judgeme_review_id": "e6606e0d-9c6b-480d-8065-4b265d5c3790"
+    },
+    {
+      "reviewer": "Mari",
+      "rating": 5,
+      "title": "Adjustable music bracelet",
+      "body": "It's adorable & very well made!",
+      "date": "07/06/2026",
+      "product_title": "Music Rope Bracelet- Pick Color",
+      "product_handle": "music-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/music-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Music_Rope_Bracelet-_Pick_Color_10.png?v=1755420319",
+      "judgeme_review_id": "79c16145-e0e1-4e3e-8181-c42faf78812b"
+    },
+    {
+      "reviewer": "Grandma",
+      "rating": 5,
+      "title": "Grand children lacrosse players",
+      "body": "I bought these for my eight and 10 year-old granddaughters when they went to lacrosse camp. They had a great time at the camp and it was all the more special because they were able to wear these adorable bracelets during the whole camp. very cute favorite colors.",
+      "date": "07/04/2026",
+      "product_title": "Lacrosse Rope Bracelet - Pick Color",
+      "product_handle": "lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Jewelry-2026-05-23T080750.185.png?v=1779538704",
+      "judgeme_review_id": "419bab07-20f4-4274-a8d7-94552adf602f"
+    },
+    {
+      "reviewer": "Terri Friedman",
+      "rating": 5,
+      "title": "Grand daughters love!!!",
+      "body": "Bought each grand daughter a bracelet and they both love theirs. Can even wear it as an anklet. 💕",
+      "date": "07/01/2026",
+      "product_title": "Ballet Dance Rope Bracelet - Pick Color",
+      "product_handle": "ballet-dance-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/ballet-dance-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Connectorcharms_23.png?v=1767733084",
+      "judgeme_review_id": "9ab7a97b-2202-4586-8d55-62e4aa3fa73f"
+    },
+    {
+      "reviewer": "Jacqueline",
+      "rating": 5,
+      "title": null,
+      "body": "Granddaughter loves the bracelet",
+      "date": "07/01/2026",
+      "product_title": "Volleyball Rope Bracelet - Pick Color",
+      "product_handle": "volleyball-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/volleyball-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Black_Volleyball_Rope_Bracelet_8f13f00d-28be-4595-9998-cd5095b185e2.png?v=1779725595",
+      "judgeme_review_id": "3e16cd3a-e6aa-436b-b751-c80310449350"
+    },
+    {
+      "reviewer": "Joann",
+      "rating": 5,
+      "title": "They were a hit!",
+      "body": "Both of my granddaughters are star lacrosse players and loved their bracelets. I found them well made, and worth the price.",
+      "date": "07/01/2026",
+      "product_title": "Lacrosse Rope Bracelet - Pick Color",
+      "product_handle": "lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Jewelry-2026-05-23T080750.185.png?v=1779538704",
+      "judgeme_review_id": "43fe4ffb-1508-4673-a2da-b18c293bc743"
+    },
+    {
+      "reviewer": "Heather O.",
+      "rating": 5,
+      "title": "Great present",
+      "body": "Service was prompt and accurate. More importantly,my daughter,(who played bass drum on her indoor percussion team) loved it when I gave it to her as a graduation gift. Drummer/music gifts are hard to find and this was perfect.",
+      "date": "07/01/2026",
+      "product_title": "Personalized Base Drum Charm Necklace",
+      "product_handle": "personalized-base-drum-charm-necklace",
+      "product_url": "https://sportybella.com/products/personalized-base-drum-charm-necklace",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/products/music_35.png?v=1663651745",
+      "judgeme_review_id": "252c8af7-f539-4a78-a134-73aafb8e5b7a"
+    },
+    {
+      "reviewer": "Debbie Hood",
+      "rating": 5,
+      "title": "Track star",
+      "body": "I love this tassel option as my son has run cross country all 4 years of high school. This will be a wonderful addition to his cap",
+      "date": "06/29/2026",
+      "product_title": "Running Graduation Tassel Charm",
+      "product_handle": "running-graduation-tassel-charm",
+      "product_url": "https://sportybella.com/products/running-graduation-tassel-charm",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/CrossCountryTasselCharms-2026-02-28T224847.214.png?v=1776367527",
+      "judgeme_review_id": "388ca631-f706-4d02-89f4-32c9be6570d4"
+    },
+    {
+      "reviewer": "Maria DiClementi",
+      "rating": 5,
+      "title": "Mer",
+      "body": "I gave this bracelet to my granddaughter for her dance recital. She loved it. I will be purchasing more bracelets in the future. Great quality. I highly recommend it.",
+      "date": "06/29/2026",
+      "product_title": "Dance Infinity Adjustable Rope Bracelet - Pick Charm",
+      "product_handle": "dance-infinity-love-adjustable-rope-bracelet",
+      "product_url": "https://sportybella.com/products/dance-infinity-love-adjustable-rope-bracelet",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Dance_Infinity_Adjustable_Rope_Bracelet_-_Pick_Charm_1.png?v=1752549344",
+      "judgeme_review_id": "bdad0884-53a6-44ee-8072-3ec5ce00ed55"
+    },
+    {
+      "reviewer": "Diane Pearman",
+      "rating": 5,
+      "title": null,
+      "body": "Excellent value. Looks just like pictures",
+      "date": "06/28/2026",
+      "product_title": "Love to Dance Heart Rope Bracelet",
+      "product_handle": "love-to-dance-heart-rope-bracelet",
+      "product_url": "https://sportybella.com/products/love-to-dance-heart-rope-bracelet",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/DanceBracelets2_99.png?v=1763734608",
+      "judgeme_review_id": "811c96a7-2df3-4341-b23f-f7940836d5c6"
+    },
+    {
+      "reviewer": "Philip DeFelice",
+      "rating": 5,
+      "title": "Nice product",
+      "body": "Was a gift well liked",
+      "date": "06/26/2026",
+      "product_title": "Tennis Rope Bracelet - Pick Color",
+      "product_handle": "tennis-rope-bracelet",
+      "product_url": "https://sportybella.com/products/tennis-rope-bracelet",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Amazon_34.png?v=1773605046",
+      "judgeme_review_id": "04dd7d3c-5e75-4673-b330-4a84b27963f8"
+    },
+    {
+      "reviewer": "Darcy",
+      "rating": 5,
+      "title": "Bracelets",
+      "body": "Ordering more. Loved",
+      "date": "06/26/2026",
+      "product_title": "Personalized Engraved Dance Heart Rope Bracelet",
+      "product_handle": "personalized-engraved-dance-heart-rope-bracelet",
+      "product_url": "https://sportybella.com/products/personalized-engraved-dance-heart-rope-bracelet",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Engraved_Dance_Heart_Rope_Bracelet.png?v=1751901271",
+      "judgeme_review_id": "10853efa-7629-4e4d-83a3-a9849d4d9bdd"
+    },
+    {
+      "reviewer": "WILLIAM WILSON",
+      "rating": 5,
+      "title": "Thumbs up",
+      "body": "Granddaughter loved it.",
+      "date": "06/26/2026",
+      "product_title": "Lacrosse Rope Bracelet - Pick Color",
+      "product_handle": "lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Jewelry-2026-05-23T080750.185.png?v=1779538704",
+      "judgeme_review_id": "1d452416-5776-40bd-99c4-043067b5bafd"
+    },
+    {
+      "reviewer": "Bruce Baker",
+      "rating": 5,
+      "title": "My Grandson loved it",
+      "body": "Nice quality!",
+      "date": "06/25/2026",
+      "product_title": "Lacrosse Rope Bracelet - Pick Color",
+      "product_handle": "lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Jewelry-2026-05-23T080750.185.png?v=1779538704",
+      "judgeme_review_id": "6ee1b2b1-0925-4794-b491-00861ed7b6ac"
+    },
+    {
+      "reviewer": "Irene",
+      "rating": 5,
+      "title": "Perfect gift",
+      "body": "My grandkids loved them. Perfect gift for there sport.",
+      "date": "06/25/2026",
+      "product_title": "Lacrosse Rope Bracelet - Pick Color",
+      "product_handle": "lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_url": "https://sportybella.com/products/lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Jewelry-2026-05-23T080750.185.png?v=1779538704",
+      "judgeme_review_id": "1d66cf79-dd54-4134-b15b-8f4bfb8d1e19"
+    }
+  ],
+  "per_product": [
+    {
+      "handle": "lacrosse-adjustable-rope-bracelet-pick-color",
+      "product_title": "Lacrosse Rope Bracelet with a Charm - USA Made",
+      "shopify_product_id": null,
+      "rating": 4.89,
+      "count": 226,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "volleyball-rope-bracelet-pick-color",
+      "product_title": "Adjustable Volleyball Rope Bracelet with a Charm",
+      "shopify_product_id": null,
+      "rating": 4.93,
+      "count": 150,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "tennis-rope-bracelet",
+      "product_title": "Tennis Rope Bracelet with Customizable Charms",
+      "shopify_product_id": null,
+      "rating": 4.91,
+      "count": 32,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "dance-infinity-love-adjustable-rope-bracelet",
+      "product_title": "Dance Infinity Adjustable Rope Bracelet - Pick Charm",
+      "shopify_product_id": null,
+      "rating": 4.86,
+      "count": 7,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "love-to-dance-heart-rope-bracelet",
+      "product_title": "Love to Dance Heart Rope Bracelet",
+      "shopify_product_id": null,
+      "rating": 4.71,
+      "count": 7,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "personalized-engraved-dance-heart-rope-bracelet",
+      "product_title": "Personalized Engraved Dance Heart Rope Bracelet",
+      "shopify_product_id": null,
+      "rating": 5.0,
+      "count": 7,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "ballet-dance-rope-bracelet-pick-color",
+      "product_title": "Dance Ballet Rope Bracelet with a Ballet Slipper Charm",
+      "shopify_product_id": null,
+      "rating": 5.0,
+      "count": 3,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "lacrosse-adjustable-rope-bracelet-pick-color-2",
+      "product_title": "Lacrosse Adjustable Rope Bracelet - Pick Charm",
+      "shopify_product_id": null,
+      "rating": 5.0,
+      "count": 3,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "music-rope-bracelet-pick-color",
+      "product_title": "Music Rope Bracelet- Pick Color",
+      "shopify_product_id": null,
+      "rating": 5.0,
+      "count": 3,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "girls-infinity-soccer-gift-set-bracelet-hair-ties",
+      "product_title": null,
+      "shopify_product_id": "11223295047",
+      "rating": 5.0,
+      "count": 2,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    },
+    {
+      "handle": "personalized-base-drum-charm-necklace",
+      "product_title": "Personalized Base Drum Charm Necklace",
+      "shopify_product_id": null,
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "running-graduation-tassel-charm",
+      "product_title": "Running Graduation Tassel Charm",
+      "shopify_product_id": null,
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "pdp_jdgm_prev_badge",
+        "pdp_json_ld_aggregateRating",
+        "pdp_review_widget"
+      ]
+    },
+    {
+      "handle": "basketball-premium-velvet-scrunchie-2pc-set",
+      "product_title": null,
+      "shopify_product_id": "4499918323800",
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    },
+    {
+      "handle": "girls-infinity-volleyball-gift-set-bracelet-hair-ties",
+      "product_title": null,
+      "shopify_product_id": "11223296199",
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    },
+    {
+      "handle": "basketball-rhinestone-necklace",
+      "product_title": null,
+      "shopify_product_id": "1924312727640",
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    },
+    {
+      "handle": "gymnastics-bangle-bracelet-1",
+      "product_title": null,
+      "shopify_product_id": "11223331463",
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    },
+    {
+      "handle": "girls-gymnastics-bangle-bracelet",
+      "product_title": null,
+      "shopify_product_id": "11223359559",
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    },
+    {
+      "handle": "gymnastics-live-love-bangle-bracelet",
+      "product_title": null,
+      "shopify_product_id": "2078158094424",
+      "rating": 5.0,
+      "count": 1,
+      "verified_via": [
+        "homepage_jdgm_prev_badge"
+      ]
+    }
+  ]
+}

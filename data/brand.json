@@ -1,0 +1,658 @@
+{
+  "store": "Sportybella",
+  "domain": "https://sportybella.com",
+  "logo": "https://cdn.shopify.com/s/files/1/2205/5045/files/mainlogo.png?v=1618482216",
+  "logo_note": "Rendered at width=200 in header (wide wordmark, ratio approx 500:52). Shop-domain variant https://sportybella.com/cdn/shop/files/mainlogo.png?v=1618482216&width=500 also resolves 200.",
+  "meta_description": "Girls Custom Sports Jewelry & Accessories. Enjoy fast shipping on coach and team gifts, personalized jewelry and accessories for girls.",
+  "announcement": "FREE SHIPPING ON ORDERS OVER $49.99",
+  "nav": [
+    {
+      "title": "Shop By Sport",
+      "href": null,
+      "groups": [
+        {
+          "title": "Team Sports",
+          "href": "/pages/choose-your-sports",
+          "links": [
+            {
+              "title": "All Sports",
+              "href": "/collections"
+            },
+            {
+              "title": "Baseball",
+              "href": "/pages/baseball-jewelry"
+            },
+            {
+              "title": "Basketball",
+              "href": "/pages/basketball"
+            },
+            {
+              "title": "Cheer",
+              "href": "/pages/girls-cheer-jewelry"
+            },
+            {
+              "title": "Dance",
+              "href": "/pages/girls-dance-jewelry"
+            },
+            {
+              "title": "Field Hockey",
+              "href": "/pages/copy-of-field-hockey-jewelry-accessories"
+            },
+            {
+              "title": "Flag Football",
+              "href": "/collections/flag-football"
+            },
+            {
+              "title": "Football",
+              "href": "/pages/football-jewelry"
+            },
+            {
+              "title": "Hockey",
+              "href": "/pages/girls-hockey-jewelry"
+            },
+            {
+              "title": "Lacrosse",
+              "href": "/pages/girls-lacrosse-jewelry"
+            },
+            {
+              "title": "Soccer",
+              "href": "/pages/girls-soccer-jewelry"
+            },
+            {
+              "title": "Softball",
+              "href": "/pages/girls-softball-jewelry"
+            },
+            {
+              "title": "Volleyball",
+              "href": "/pages/girls-volleyball-jewelry"
+            }
+          ]
+        },
+        {
+          "title": "Individual Sports",
+          "href": "/pages/choose-your-sports",
+          "links": [
+            {
+              "title": "Bowling",
+              "href": "/collections/bowling"
+            },
+            {
+              "title": "Equestrian",
+              "href": "/pages/girls-equestrian-jewelry"
+            },
+            {
+              "title": "Figure Skating",
+              "href": "/pages/girls-figure-skating-jewelry"
+            },
+            {
+              "title": "Golf",
+              "href": "/pages/girls-golf-jewelry"
+            },
+            {
+              "title": "Gymnastics",
+              "href": "/pages/girls-gymnastics-jewelry"
+            },
+            {
+              "title": "Pickleball",
+              "href": "/collections/pickleball"
+            },
+            {
+              "title": "Running",
+              "href": "/pages/girls-runner-jewelry"
+            },
+            {
+              "title": "Ski & Snowboard",
+              "href": "/collections/snowboarder"
+            },
+            {
+              "title": "Swim",
+              "href": "/collections/swim"
+            },
+            {
+              "title": "Tennis",
+              "href": "/pages/girls-tennis-jewelry"
+            },
+            {
+              "title": "Track and Field",
+              "href": "/collections/track-and-field"
+            },
+            {
+              "title": "Wrestling",
+              "href": "/collections/wrestling"
+            }
+          ]
+        },
+        {
+          "title": "Other Sports",
+          "href": "/pages/choose-your-sports",
+          "links": [
+            {
+              "title": "Art",
+              "href": "/pages/girls-art-jewelry"
+            },
+            {
+              "title": "Archery",
+              "href": "/collections/archery-collection"
+            },
+            {
+              "title": "Drama",
+              "href": "/collections/drama"
+            },
+            {
+              "title": "Fitness",
+              "href": "/collections/fitness-collection"
+            },
+            {
+              "title": "Friendship",
+              "href": "/collections/friendship-collection"
+            },
+            {
+              "title": "Martial Arts",
+              "href": "/collections/martial-arts"
+            },
+            {
+              "title": "Music",
+              "href": "/pages/girls-music-jewelry"
+            },
+            {
+              "title": "Pom",
+              "href": "/collections/pom-collection"
+            },
+            {
+              "title": "Rowing",
+              "href": "/collections/rowing"
+            },
+            {
+              "title": "Twirling",
+              "href": "/collections/twirling-1"
+            },
+            {
+              "title": "Waterpolo",
+              "href": "/collections/water-polo"
+            },
+            {
+              "title": "Yoga",
+              "href": "/collections/yoga-1"
+            }
+          ]
+        },
+        {
+          "title": "Other",
+          "href": "/collections",
+          "links": [
+            {
+              "title": "All Sports",
+              "href": "/collections"
+            },
+            {
+              "title": "Sale",
+              "href": "/collections/clearance"
+            },
+            {
+              "title": "Graduation",
+              "href": "/collections/graduation-collection"
+            },
+            {
+              "title": "Christian Collection",
+              "href": "/collections/christian-collection"
+            },
+            {
+              "title": "Teacher Collection",
+              "href": "/collections/teacher-gifts-collection"
+            },
+            {
+              "title": "Custom",
+              "href": "/collections/custom"
+            },
+            {
+              "title": "Gift Bags",
+              "href": "/collections/gift-bags"
+            },
+            {
+              "title": "Cards",
+              "href": "/collections/cards-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Shop By Type",
+      "href": null,
+      "groups": [
+        {
+          "title": "Shop By Type",
+          "href": "/collections",
+          "links": [
+            {
+              "title": "Rope Bracelets",
+              "href": "/collections/rope-bracelet-collection"
+            },
+            {
+              "title": "Earrings",
+              "href": "/collections/earrings"
+            },
+            {
+              "title": "Keychains",
+              "href": "/collections/keychains"
+            },
+            {
+              "title": "Necklaces",
+              "href": "/collections/necklaces-1"
+            },
+            {
+              "title": "Hair Accessories",
+              "href": "/collections/hair-accessories"
+            },
+            {
+              "title": "Water Bottle Pouches",
+              "href": "/collections/water-bottle-pouches"
+            },
+            {
+              "title": "Cosmetic Bags",
+              "href": "/collections/cosmetic-bags"
+            },
+            {
+              "title": "Sports Bags",
+              "href": "/collections/sportybags"
+            },
+            {
+              "title": "Charms",
+              "href": "/collections/charms-2"
+            },
+            {
+              "title": "Cards",
+              "href": "/collections/cards-1"
+            },
+            {
+              "title": "Gift Bags",
+              "href": "/collections/gift-bags"
+            },
+            {
+              "title": "Ornaments",
+              "href": "/collections/christmas-ornaments"
+            }
+          ]
+        },
+        {
+          "title": "Occasion",
+          "href": "/collections/graduation",
+          "links": [
+            {
+              "title": "Graduation",
+              "href": "/collections/graduation"
+            },
+            {
+              "title": "Birthday",
+              "href": "/collections/birthday"
+            },
+            {
+              "title": "Friendship",
+              "href": "/collections/friend-collection"
+            },
+            {
+              "title": "Coach Gifts",
+              "href": "/collections/coach-gifts"
+            },
+            {
+              "title": "Best Seller",
+              "href": "/collections/rope-bracelet-collection"
+            },
+            {
+              "title": "Gift Guide",
+              "href": "/collections/gift-sets"
+            },
+            {
+              "title": "Sale",
+              "href": "/collections/clearance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Personalize",
+      "href": null,
+      "links": [
+        {
+          "title": "Build it",
+          "href": "/collections/build-it"
+        },
+        {
+          "title": "Customize",
+          "href": "/pages/personalized"
+        },
+        {
+          "title": "Engrave",
+          "href": "/collections/engraved"
+        }
+      ]
+    },
+    {
+      "title": "Gifts",
+      "href": null,
+      "links": [
+        {
+          "title": "Gift Sets",
+          "href": "/collections/gift-sets"
+        },
+        {
+          "title": "Graduation Gifts",
+          "href": "/collections/graduation-collections"
+        },
+        {
+          "title": "Coach Gifts",
+          "href": "/collections/coach-gifts"
+        },
+        {
+          "title": "Teacher Gifts",
+          "href": "/collections/teacher-gifts-collection"
+        },
+        {
+          "title": "Mother's Day Gifts",
+          "href": "/collections/mom-collection"
+        },
+        {
+          "title": "Accessories",
+          "href": "/collections/sport-accessories"
+        }
+      ]
+    },
+    {
+      "title": "About",
+      "href": null,
+      "links": [
+        {
+          "title": "Our Story",
+          "href": "/pages/about-us-1"
+        },
+        {
+          "title": "Wholesale",
+          "href": "/pages/wholesale-account"
+        },
+        {
+          "title": "Ambassadors",
+          "href": "/pages/become-a-sporty-bella-affiliate"
+        },
+        {
+          "title": "Run a Fundraiser",
+          "href": "/pages/fundraiser"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "handle": "baseball",
+      "title": "Baseball",
+      "url": "https://sportybella.com/collections/baseball",
+      "products_count": 108,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/blackbaseballbracelet.png?v=1752946196",
+      "image_alt": "Baseball Rope Bracelet - Pick Color",
+      "image_size": "1200x1200"
+    },
+    {
+      "handle": "softball",
+      "title": "Softball",
+      "url": "https://sportybella.com/collections/softball",
+      "products_count": 242,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Softball_Rope_Bracelet_4_4360cbbd-e4f4-4bb6-83f5-1c36509f0949.png?v=1751467104",
+      "image_alt": "Softball Rope Bracelet - Pick Color",
+      "image_size": "2000x2000"
+    },
+    {
+      "handle": "soccer",
+      "title": "Soccer",
+      "url": "https://sportybella.com/collections/soccer",
+      "products_count": 202,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Black_Soccer_rope_bracelet.png?v=1779724758",
+      "image_alt": "Soccer Rope Bracelet - Pick Color",
+      "image_size": "2500x2500"
+    },
+    {
+      "handle": "basketball",
+      "title": "Basketball",
+      "url": "https://sportybella.com/collections/basketball",
+      "products_count": 218,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/ropebracelets_4.png?v=1755900834",
+      "image_alt": "Basketball Rope Bracelet - Pick Color",
+      "image_size": "1000x1000"
+    },
+    {
+      "handle": "volleyball",
+      "title": "Volleyball",
+      "url": "https://sportybella.com/collections/volleyball",
+      "products_count": 239,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Black_Volleyball_Rope_Bracelet_8f13f00d-28be-4595-9998-cd5095b185e2.png?v=1779725595",
+      "image_alt": "Volleyball Rope Bracelet - Pick Color",
+      "image_size": "2500x2500"
+    },
+    {
+      "handle": "gymnastics",
+      "title": "Gymnastics",
+      "url": "https://sportybella.com/collections/gymnastics",
+      "products_count": 137,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/gymnasticsbracelet_1_4b3f8caf-81cd-48b1-8c9b-099b1750b526.png?v=1751565289",
+      "image_alt": "Gymnastics Adjustable Rope Bracelet - Pick Colors",
+      "image_size": "1000x1000"
+    },
+    {
+      "handle": "cheer",
+      "title": "Personalized Cheer Gifts",
+      "display_title": "Cheer",
+      "url": "https://sportybella.com/collections/cheer",
+      "products_count": 117,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Cheer_Adjustable_Rope_Bracelet_-_Pick_Color_Charm_4.png?v=1751781261",
+      "image_alt": "Cheer Adjustable Rope Bracelet - Pick Color & Charm",
+      "image_size": "1200x1200"
+    },
+    {
+      "handle": "dance",
+      "title": "Dance",
+      "url": "https://sportybella.com/collections/dance",
+      "products_count": 236,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/danceropebracelets.png?v=1767733137",
+      "image_alt": "Dance Rope Bracelet - Pick Color",
+      "image_size": "1000x1000"
+    },
+    {
+      "handle": "track-and-field",
+      "title": "Track and Field Jewelry",
+      "display_title": "Track & Field",
+      "url": "https://sportybella.com/collections/track-and-field",
+      "products_count": 109,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Track_and_Field_Sneaker_Rope_Bracelet_8_61bdbdc6-38aa-43c9-be7a-44d233901440.png?v=1751782861",
+      "image_alt": "Track and Field Sneaker Rope Bracelet",
+      "image_size": "2000x2000"
+    },
+    {
+      "handle": "tennis",
+      "title": "Tennis",
+      "url": "https://sportybella.com/collections/tennis",
+      "products_count": 156,
+      "image": "https://cdn.shopify.com/s/files/1/2205/5045/files/Amazon_34.png?v=1773605046",
+      "image_alt": "Tennis Rope Bracelet - Pick Color",
+      "image_size": "1000x1000"
+    }
+  ],
+  "faq_heading": "Frequently Asked Questions",
+  "faq": [
+    {
+      "question": "Where is the jewelry made?",
+      "answer": "Our jewelry is handmade with love in Massachusetts"
+    },
+    {
+      "question": "How fast can I get it?",
+      "answer": "Processing time for any order is 1 to 3 business days. If the order is placed with standard shipping it will typically arrive in 5 to 7 business days once it has shipped. However due to the current USPS delays we are unable to guarantee a specific delivery date. If something is needed quickly, we recommend placing the order with our 2 Day Shipping option through FedEx, for a flat rate of $8.75. Please note, selecting faster shipping at checkout does not change our processing time. As most of our items are made by hand."
+    },
+    {
+      "question": "How much is shipping?",
+      "answer": "USPS First Class Mail- $3.99 Fedex 2 Day $8.75 Express 1 Day $29.99 **Free Shipping for Orders Over $39.99**"
+    },
+    {
+      "question": "Can I create a custom piece of jewelry?",
+      "answer": "Yes, we would love to help you create the perfect piece of custom jewelry for someone special. Please send us a message at Support@sportybella.com"
+    },
+    {
+      "question": "Do you ship worldwide?",
+      "answer": "Yes, we do offer several options for worldwide shipping"
+    },
+    {
+      "question": "How do I care for my jewelry?",
+      "answer": "Want your jewelry to last? Some simple care can help your piece of jewelry last for a lifetime even if it is not sterling or 14K gold. Protect the plating of your jewelry by removing it when washing your hands, swimming, exercising, cleaning and before applying any kind of personal body product. Maintain your jewelry’s shine by avoiding contact with agents such as soaps, perfume, lotion, makeup, hair & cleaning products, etc. You can purchase jewelry cleaning solutions to dip your jewelry into, but we do not recommend those for any jewelry pieces that have a sparkle accent. Use a cotton swab or soft cloth to clean. Next, to clean your pieces, you can use a mild soap and some warm water. Be sure to rinse well and then pat dry. Always be sure your jewelry is COMPLETELY dry before putting in storage. You can polish with a soft cloth or chamois. Any of the metals in our jewelry (silver, gold, brass or copper) can tarnish or have water spots if not dried well. The Sportybella jewelry pouch doubles as a safe haven for your jewelry’s storage and a polishing cloth to keep it looking bright and shiny."
+    },
+    {
+      "question": "Do you offer team discounts?",
+      "answer": "Yes, we would love to help you get gifts for your team and we offer a bulk discount. Please contact Support@sportybella.com to find out more information."
+    }
+  ],
+  "trust": [
+    "Free Shipping On Orders Above $49.99",
+    "100% Money Back Guarantee",
+    "Hand Made With Love In USA"
+  ],
+  "shipping": {
+    "source": "https://sportybella.com/pages/shipping",
+    "free_shipping": "Free Shipping over $49.99(not including shipping cost) on all non-wholesale orders for domestic US.",
+    "standard_method": "Our standard shipping method is First Class Mail.",
+    "processing_time": "Our products are handmade and require a processing time is of 1-3 business days(separate from shipping time).",
+    "standard_delivery": "Packages are typically delivered within 3-5 business days after processing.",
+    "holiday_note": "***Please note that production times from 11/15-12/24 is 3-5 business days*******",
+    "expedited": "In most cases, the expected delivery date for priority/expedited shipping will reflect a delivery time of 2 business days and is based on origin, destination, and drop-off time. The expected delivery date does not come with a money-back guarantee.",
+    "rates": {
+      "usps_first_class_mail": "$3.99",
+      "fedex_2_day": "$8.75",
+      "express_1_day": "$29.99",
+      "rates_source": "Homepage FAQ 'How much is shipping?' (FAQ states free shipping over $39.99; announcement bar, trust bar and shipping page all say $49.99)"
+    },
+    "tracking": "A tracking number is generated once the order has been processed & packed.",
+    "worldwide": "Yes, we do offer several options for worldwide shipping"
+  },
+  "returns": {
+    "source": "https://sportybella.com/policies/refund-policy",
+    "guarantee": "We stand behind the quality of our products and want you to feel confident shopping with Sportybella.",
+    "window": "Orders are eligible for return within 30 days of the delivery date. Requests submitted after 30 days cannot be approved.",
+    "condition": "The item is unused, unworn, and in the same condition as received; returned in its original packaging; shows no signs of wear, damage, washing, or alteration.",
+    "custom_items": "Custom and personalized items are final sale and are not eligible for return or exchange unless the item arrives defective or incorrect due to our error.",
+    "shipping_charges": "Original shipping and handling charges are non refundable.",
+    "return_postage": "Return shipping costs are the responsibility of the customer and are not reimbursed.",
+    "exchanges": "Exchanges must be for an item of equal or lesser value. Any price difference will not be refunded.",
+    "how_to_start": "Please contact our customer service team at support@sportybella.com before sending anything back. Returns sent without prior authorization cannot be accepted.",
+    "refund_processing": "Approved refunds are issued to the original form of payment used at checkout. Please allow several business days for the credit to appear, as processing times vary by financial institution.",
+    "satisfaction_guarantee_page": "/pages/100-satisfaction-guarantee",
+    "contact": "support@sportybella.com"
+  },
+  "about": "SportyBella is helping female athletes all over the globe realize the power of team but also themselves through our sport-specific athletic jewelry, accessories and programs. Our mission is to provide female athletes of all ages and abilities beautiful, inexpensive sport accessories and products to help enhance team spirit and leadership. My name is Kristina and I’m the owner of Sportybella. My team and I help all female athletes look and feel their best when they participate in their sport by selling top quality, jewelry and accessories. Rated 4.9 Stars By 1000+ Happy Customers.",
+  "about_source": "https://sportybella.com/pages/about-us-1 (homepage has no long about blurb; footer carries only the mission line)",
+  "footer": [
+    {
+      "title": null,
+      "links": [
+        {
+          "title": "Affiliates",
+          "href": "/pages/become-a-sporty-bella-affiliate"
+        },
+        {
+          "title": "Custom Bracelets",
+          "href": "/pages/team-gifts"
+        },
+        {
+          "title": "Team Discount",
+          "href": "/pages/team-discount"
+        },
+        {
+          "title": "Wholesale Account",
+          "href": "/pages/wholesale-account"
+        },
+        {
+          "title": "Fundraiser",
+          "href": "/pages/fundraiser"
+        },
+        {
+          "title": "Blog",
+          "href": "/blogs/news"
+        }
+      ]
+    },
+    {
+      "title": null,
+      "links": [
+        {
+          "title": "Contact Us",
+          "href": "/pages/contact-us"
+        },
+        {
+          "title": "About Us",
+          "href": "/pages/about-us-1"
+        },
+        {
+          "title": "Shipping & Returns",
+          "href": "/pages/shipping"
+        },
+        {
+          "title": "Jewelry Care",
+          "href": "/pages/jewelry-care"
+        },
+        {
+          "title": "100% Satisfaction Guarantee",
+          "href": "/pages/100-satisfaction-guarantee"
+        },
+        {
+          "title": "Privacy Policy",
+          "href": "/pages/privacy-policy-1"
+        },
+        {
+          "title": "Visit our partner site: Born to Rally(Pickleball)",
+          "href": "https://www.borntorally.com/"
+        },
+        {
+          "title": "Visit our partner site: Infinity Collection",
+          "href": "https://infinitycollection.org/"
+        }
+      ]
+    },
+    {
+      "title": "Our mission",
+      "text": "If you need to contact us with questions, feedback, testimonial or a suggestion, send us an email",
+      "links": [
+        {
+          "title": "send us an email",
+          "href": "/pages/contact-us"
+        }
+      ]
+    },
+    {
+      "title": "Subscribe to our emails",
+      "links": [
+        {
+          "title": "Facebook",
+          "href": "https://www.facebook.com/Sportybella/"
+        },
+        {
+          "title": "Instagram",
+          "href": "https://www.instagram.com/sportybellas/"
+        },
+        {
+          "title": "YouTube",
+          "href": "https://www.youtube.com/@sportybella3737"
+        }
+      ]
+    }
+  ],
+  "footer_extra": {
+    "reviews_badge": "3836 Verified Reviews",
+    "copyright": "© 2026, Sportybella",
+    "payment_methods": [
+      "Amazon",
+      "American Express",
+      "Apple Pay",
+      "Diners Club",
+      "Discover",
+      "Google Pay",
+      "Mastercard",
+      "PayPal",
+      "Shop Pay",
+      "Visa"
+    ]
+  }
+}
