@@ -300,6 +300,7 @@ def footer(root):
       <span>&copy; {year} SportyBella &middot; Handmade in the USA</span>
       <span>{e(AGG['raw'].get('jdgm_verified_badge_total','3836') if isinstance(AGG.get('raw'), dict) else '3836')} Verified Reviews &middot; {AGG['rating']:g}&#9733;</span>
     </div>
+    <p class="footer-made">Made by <a href="https://palmettoaiautomation.com">Palmetto AI Automation</a></p>
   </div>
 </footer>
 {cart_drawer(root)}
