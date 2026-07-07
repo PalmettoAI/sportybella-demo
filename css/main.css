@@ -662,6 +662,13 @@ select.chip { appearance: none; padding-right: 34px; background-image: url("data
 .search-item .p { font-weight: 750; font-size: var(--fs-sm); }
 .search-empty { color: var(--muted); text-align: center; padding: var(--sp-5); font-size: var(--fs-sm); }
 
+/* info pages */
+.prose { max-width: 68ch; display: grid; gap: var(--sp-3); padding-block: var(--sp-2) var(--sp-8); }
+.prose h2 { font-size: var(--fs-md); font-weight: 800; font-stretch: 110%; margin-top: var(--sp-4); }
+.prose p, .prose li { color: var(--ink-soft); font-size: var(--fs-base); line-height: 1.65; }
+.prose ul { padding-left: 1.2em; display: grid; gap: 8px; }
+.prose a { color: var(--accent-deep); }
+
 /* toast + demo ribbon */
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px);

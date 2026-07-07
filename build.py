@@ -289,10 +289,11 @@ def footer(root):
       <div class="footer-col">
         <h3>Help</h3>
         <ul>
-          <li><a href="{root}index.html#faq">Shipping &amp; FAQ</a></li>
-          <li><a href="{root}index.html#faq">30-Day Returns</a></li>
-          <li><a href="{root}index.html#reviews">Reviews</a></li>
-          <li><a href="https://palmettoaiautomation.com">Site by PalmettoAI</a></li>
+          <li><a href="{root}pages/shipping-returns.html">Shipping &amp; Returns</a></li>
+          <li><a href="{root}pages/jewelry-care.html">Jewelry Care</a></li>
+          <li><a href="{root}pages/team-wholesale.html">Team &amp; Wholesale</a></li>
+          <li><a href="{root}pages/contact.html">Contact</a></li>
+          <li><a href="{root}pages/about.html">About Us</a></li>
         </ul>
       </div>
     </div>
@@ -579,6 +580,99 @@ def build_collection(slug, title, desc, items, root="../"):
     outdir.mkdir(exist_ok=True)
     (outdir / f"{slug}.html").write_text(page)
 
+# ---------------------------------------------------------------- info pages
+def build_info_page(slug, title, eyebrow, intro, sections, desc, cta=None, root="../"):
+    """sections: list of (heading, body_html) — body_html is pre-escaped."""
+    body = ""
+    for h, s in sections:
+        body += f"<h2>{e(h)}</h2>\n{s}\n"
+    cta_html = ""
+    if cta:
+        cta_html = f'<p style="margin-top:var(--sp-4)"><a class="btn" href="{cta[1]}">{e(cta[0])}</a></p>'
+    page = head(f"{title} — SportyBella", desc, root)
+    page += header(root)
+    page += f"""
+<main id="main-content" tabindex="-1">
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol><li><a href="{root}index.html">Home</a></li><li aria-current="page">{e(title)}</li></ol>
+    </nav>
+    <div class="collection-head">
+      <p class="eyebrow">{e(eyebrow)}</p>
+      <h1 class="display">{e(title)}</h1>
+      <p>{e(intro)}</p>
+    </div>
+    <div class="prose">
+      {body}
+      {cta_html}
+    </div>
+  </div>
+</main>
+"""
+    page += footer(root)
+    outdir = ROOT / "pages"
+    outdir.mkdir(exist_ok=True)
+    (outdir / f"{slug}.html").write_text(page)
+
+def paras(*texts):
+    return "".join(f"<p>{e(t)}</p>" for t in texts if t)
+
+def build_info_pages():
+    ship = brand["shipping"]; ret = brand["returns"]
+    faq = brand["faq"]
+
+    about_txt = brand["about"]
+    about_parts = about_txt.split("My name is Kristina")
+    build_info_page("about", "Our Story", "About SportyBella",
+        "Sport-specific jewelry and accessories, handmade in Massachusetts for female athletes everywhere.",
+        [("Why we exist", paras(about_parts[0].strip())),
+         ("From Kristina, our founder", paras(("My name is Kristina" + about_parts[1]).strip() if len(about_parts) > 1 else "")),
+        ],
+        "SportyBella's story — handmade sports jewelry for female athletes, rated 4.9 stars by thousands of happy customers.",
+        cta=("Shop Her Sport", "../index.html#shop-by-sport"))
+
+    rates = ship.get("rates", {})
+    rates_html = f"""
+<ul>
+<li><strong>USPS First Class</strong> — {e(rates.get('usps_first_class_mail','$3.99'))}</li>
+<li><strong>FedEx 2-Day</strong> — {e(rates.get('fedex_2_day','$8.75'))}</li>
+<li><strong>Express 1-Day</strong> — {e(rates.get('express_1_day','$29.99'))}</li>
+<li><strong>FREE standard shipping</strong> on US orders over ${FREE_SHIP}</li>
+</ul>"""
+    build_info_page("shipping-returns", "Shipping & Returns", "The practical stuff",
+        f"Free US shipping over ${FREE_SHIP}, 1–3 day handmade processing, and a 30-day return window.",
+        [("Processing time", paras(ship.get("processing_time"), ship.get("holiday_note","").strip("*"))),
+         ("Delivery", paras(ship.get("standard_method"), ship.get("standard_delivery"), ship.get("tracking",""))),
+         ("Shipping rates", rates_html),
+         ("Returns", paras(ret.get("guarantee"), ret.get("window"), ret.get("condition"))),
+         ("Personalized items", paras(ret.get("custom_items"))),
+         ("Exchanges & refunds", paras(ret.get("exchanges"), ret.get("shipping_charges"), ret.get("return_postage"))),
+         ("How to start a return", paras(ret.get("how_to_start", "Email Support@sportybella.com with your order number and we'll take care of you."))),
+        ],
+        f"Shipping rates, processing times and the 30-day return policy for SportyBella orders. Free US shipping over ${FREE_SHIP}.")
+
+    build_info_page("jewelry-care", "Jewelry Care", "Make it last",
+        "Simple habits that keep her jewelry game-ready for seasons, not weeks.",
+        [("Care guide", paras(faq[5]["answer"]))],
+        "How to care for SportyBella jewelry — protect the plating, keep the shine, make every piece last.")
+
+    build_info_page("team-wholesale", "Team Orders & Wholesale", "Gear up the whole squad",
+        "Bulk discounts for teams, plus a wholesale program for shops and organizations.",
+        [("Team & bulk discounts", paras(faq[6]["answer"])),
+         ("Wholesale", paras("Our wholesale program offers up to 40% off select items for your team or shop. Email Support@sportybella.com and tell us about your organization — we'll get you set up.")),
+        ],
+        "Team bulk discounts and the SportyBella wholesale program — up to 40% off select items for teams and shops.",
+        cta=("Shop Team Gifts", "../collections/gifts.html"))
+
+    build_info_page("contact", "Contact Us", "We're real people",
+        "Questions about an order, a custom piece, or a team discount — we answer every message.",
+        [("Email", '<p><a href="mailto:Support@sportybella.com"><strong>Support@sportybella.com</strong></a></p>'),
+         ("Custom jewelry", paras(faq[3]["answer"])),
+         ("Orders & returns", paras("Include your order number and we'll sort it out — see our Shipping & Returns page for the full policy.")),
+        ],
+        "Contact SportyBella — orders, custom jewelry requests, team discounts and wholesale.",
+        cta=("Shipping & Returns", "shipping-returns.html"))
+
 # ---------------------------------------------------------------- product pages
 def build_product(p, root="../"):
     images = p.get("images") or []
@@ -809,5 +903,7 @@ for slug in TYPE_MAP:
 for p in PRODUCTS + [HERO_PRODUCT]:
     build_product(p)
 
-pages = 1 + len(COLLECTIONS) + 5 + len(TYPE_MAP) + len(PRODUCTS) + 1
+build_info_pages()
+
+pages = 1 + len(COLLECTIONS) + 5 + len(TYPE_MAP) + len(PRODUCTS) + 1 + 5
 print(f"Built {pages} pages + js/catalog.js")
